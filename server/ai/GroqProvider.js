@@ -23,13 +23,13 @@ class GroqProvider {
     try {
       const models = await this.client.models.list();
 
-      console.log(
-        "AVAILABLE GROQ MODELS:",
-        models.data.map((model) => ({
-          id: model.id,
-          active: model.active,
-        })),
-      );
+      // console.log(
+      //   "AVAILABLE GROQ MODELS:",
+      //   models.data.map((model) => ({
+      //     id: model.id,
+      //     active: model.active,
+      //   })),
+      // );
 
       return models.data;
     } catch (error) {

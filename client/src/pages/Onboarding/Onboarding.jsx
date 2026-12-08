@@ -1074,7 +1074,7 @@ function Onboarding() {
         console.log("🎉 ONBOARDING COMPLETED SUCCESSFULLY");
 
         // Go to dashboard
-        navigate("/dashboard");
+        navigate("/career-Explorer");
       } catch (error) {
         console.error("❌ PROFILE SAVE FAILED:", error);
 
